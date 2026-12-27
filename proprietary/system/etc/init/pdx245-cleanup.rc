@@ -1,0 +1,9 @@
+on property:init.svc.fels_daemon=running
+    stop fels_daemon
+
+on property:init.svc.iddd=running
+    stop iddd
+
+on property:sys.boot_completed=1
+    stop fels_daemon
+    stop iddd

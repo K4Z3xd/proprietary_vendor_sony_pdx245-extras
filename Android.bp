@@ -1,0 +1,809 @@
+// Automatically generated for Sony Xperia 1 VI (pdx245) stock extras
+
+soong_namespace {
+    imports: [
+    ],
+}
+
+android_app_import {
+    name: "CameraAddonPermission",
+    owner: "sony",
+    apk: "proprietary/product/app/CameraAddonPermission/CameraAddonPermission.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "CameraCommonPermission",
+    owner: "sony",
+    apk: "proprietary/product/app/CameraCommonPermission/CameraCommonPermission.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcCameraCalibration-Pdx245",
+    owner: "sony",
+    apk: "proprietary/product/app/SomcCameraCalibration-Pdx245/SomcCameraCalibration-Pdx245.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcGameEnhancerBrowser",
+    owner: "sony",
+    apk: "proprietary/product/app/SomcGameEnhancerBrowser/SomcGameEnhancerBrowser.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "CameraCommon",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/CameraCommon/CameraCommon.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "CameraPanorama-Asahi",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/CameraPanorama-Asahi/CameraPanorama-Asahi.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "ExtMonitorApp",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/ExtMonitorApp/ExtMonitorApp.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcCameraApp-Asahi",
+    owner: "sony",
+    overrides: ["Camera2", "Aperture"],
+    apk: "proprietary/product/priv-app/SomcCameraApp-Asahi/SomcCameraApp-Asahi.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcGameEnhancer",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/SomcGameEnhancer/SomcGameEnhancer.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcGameEnhancerAPI",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/SomcGameEnhancerAPI/SomcGameEnhancerAPI.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcGameEnhancerMonitor",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/SomcGameEnhancerMonitor/SomcGameEnhancerMonitor.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SomcMovieCreator-ShimantoAsahi",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/SomcMovieCreator-ShimantoAsahi/SomcMovieCreator-ShimantoAsahi.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SoundEnhancement",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/SoundEnhancement/SoundEnhancement.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "UsbExtOutAudio",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/UsbExtOutAudio/UsbExtOutAudio.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "DeviceInfo",
+    owner: "sony",
+    apk: "proprietary/system_ext/app/DeviceInfo/DeviceInfo.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "ServiceMenu",
+    owner: "sony",
+    apk: "proprietary/system_ext/app/ServiceMenu/ServiceMenu.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SmartCharger-release",
+    owner: "sony",
+    apk: "proprietary/system_ext/app/SmartCharger-release/SmartCharger-release.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "aptxacu",
+    owner: "sony",
+    apk: "proprietary/system_ext/app/aptxacu/aptxacu.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "white-balance",
+    owner: "sony",
+    apk: "proprietary/system_ext/app/white-balance/white-balance.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "DisplayBooster",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/DisplayBooster/DisplayBooster.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "DolbySound",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/DolbySound/DolbySound.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "DseeService",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/DseeService/DseeService.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "IntelligentBacklight",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/IntelligentBacklight/IntelligentBacklight.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "PocketMode2",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/PocketMode2/PocketMode2.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SideSenseApp",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/SideSenseApp/SideSenseApp.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SideSenseMonitorApp",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/SideSenseMonitorApp/SideSenseMonitorApp.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SomcColorGamut",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/SomcColorGamut/SomcColorGamut.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "StaminaLevel",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/StaminaLevel/StaminaLevel.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "SuperStamina",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/SuperStamina/SuperStamina.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "ThermalWarningUi",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/ThermalWarningUi/ThermalWarningUi.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "WirelessChargeManager-release",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/WirelessChargeManager-release/WirelessChargeManager-release.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "WirelessPlaybackQuality",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/WirelessPlaybackQuality/WirelessPlaybackQuality.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "aptxals",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/aptxals/aptxals.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "aptxui",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/aptxui/aptxui.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "daxService",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/daxService/daxService.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sony.soundenhancement.libs",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sony.soundenhancement.libs.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sony.sysinfo",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sony.sysinfo.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sony.threesixtyra.audiofx",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sony.threesixtyra.audiofx.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonyericsson.psm.sysmonservice.thermal_impl",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonyericsson.psm.sysmonservice.thermal_impl.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.devicesecurity_impl",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.devicesecurity_impl.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.gesdklibrary",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.gesdklibrary.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.miscta_impl",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.miscta_impl.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.servicemenu",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.servicemenu.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.simlock.info",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.simlock.info.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.swiqisystemlib",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.swiqisystemlib.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.sysuiextension_impl",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.sysuiextension_impl.jar",
+    ],
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "com.sonymobile.thermal_engine",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/com.sonymobile.thermal_engine.jar",
+    ],
+    system_ext_specific: true,
+}
+
+
+dex_import {
+    name: "semcrilextension",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/semcrilextension.jar",
+    ],
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libservicemenu",
+    owner: "sony",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libservicemenu.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+prebuilt_overlay {
+    name: "DisplayBooster-Pdx245",
+    owner: "sony",
+    src: "proprietary/product/overlay/DisplayBooster-Pdx245.apk",
+    filename: "DisplayBooster-Pdx245.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "FrameworksRes-StaminaMode-Overlay",
+    owner: "sony",
+    src: "proprietary/product/overlay/FrameworksRes-StaminaMode-Overlay.apk",
+    filename: "FrameworksRes-StaminaMode-Overlay.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "ServiceMenu__product_pdx245_globalc2__auto_generated_rro_product",
+    owner: "sony",
+    src: "proprietary/product/overlay/ServiceMenu__product_pdx245_globalc2__auto_generated_rro_product.apk",
+    filename: "ServiceMenu__product_pdx245_globalc2__auto_generated_rro_product.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "SettingsRes-StaminaMode-Overlay",
+    owner: "sony",
+    src: "proprietary/product/overlay/SettingsRes-StaminaMode-Overlay.apk",
+    filename: "SettingsRes-StaminaMode-Overlay.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "SomcColorGamut-Pdx245",
+    owner: "sony",
+    src: "proprietary/product/overlay/SomcColorGamut-Pdx245.apk",
+    filename: "SomcColorGamut-Pdx245.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "SomcColorGamut-fullhd-display",
+    owner: "sony",
+    src: "proprietary/product/overlay/SomcColorGamut-fullhd-display.apk",
+    filename: "SomcColorGamut-fullhd-display.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "StaminaMode-Display-Overlay",
+    owner: "sony",
+    src: "proprietary/product/overlay/StaminaMode-Display-Overlay.apk",
+    filename: "StaminaMode-Display-Overlay.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "SystemUIRes-StaminaMode-Overlay",
+    owner: "sony",
+    src: "proprietary/product/overlay/SystemUIRes-StaminaMode-Overlay.apk",
+    filename: "SystemUIRes-StaminaMode-Overlay.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "aptxacu__product_pdx245_globalc2__auto_generated_rro_product",
+    owner: "sony",
+    src: "proprietary/product/overlay/aptxacu__product_pdx245_globalc2__auto_generated_rro_product.apk",
+    filename: "aptxacu__product_pdx245_globalc2__auto_generated_rro_product.apk",
+    product_specific: true,
+}
+
+prebuilt_overlay {
+    name: "aptxalsOverlay",
+    owner: "sony",
+    src: "proprietary/product/overlay/aptxalsOverlay.apk",
+    filename: "aptxalsOverlay.apk",
+    product_specific: true,
+}
+
+android_app_import {
+    name: "ExtendedAudioService",
+    owner: "sony",
+    apk: "proprietary/system_ext/priv-app/ExtendedAudioService/ExtendedAudioService.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    system_ext_specific: true,
+}
+
+android_app_import {
+    name: "AudioModeProvider",
+    owner: "sony",
+    apk: "proprietary/product/app/AudioModeProvider/AudioModeProvider.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "ThreeSixtyRASettings",
+    owner: "sony",
+    apk: "proprietary/product/app/ThreeSixtyRASettings/ThreeSixtyRASettings.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "ThreeSixtyRASystem",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/ThreeSixtyRASystem/ThreeSixtyRASystem.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "DisplayModeProvider",
+    owner: "sony",
+    apk: "proprietary/product/app/DisplayModeProvider/DisplayModeProvider.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SwiqiSystemService",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/SwiqiSystemService/SwiqiSystemService.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "IntelligentGesture",
+    owner: "sony",
+    apk: "proprietary/product/priv-app/IntelligentGesture/IntelligentGesture.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
+
+android_app_import {
+    name: "SemcSettings",
+    owner: "sony",
+    apk: "proprietary/system_ext/app/SemcSettings/SemcSettings.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "jp.co.sony.mc.spc_impl",
+    owner: "sony",
+    jars: [
+        "proprietary/system_ext/framework/jp.co.sony.mc.spc_impl.jar",
+    ],
+    system_ext_specific: true,
+}
+
+install_symlink {
+    name: "ServiceMenu_libservicemenu_symlink",
+    system_ext_specific: true,
+    installed_location: "app/ServiceMenu/lib/arm64/libservicemenu.so",
+    symlink_target: "/system_ext/lib64/libservicemenu.so",
+}
+
+android_app_import {
+    name: "app-com-facebook-services",
+    owner: "meta",
+    apk: "proprietary/product/priv-app/app-com-facebook-services/app-com-facebook-services.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    enforce_uses_libs: false,
+    privileged: true,
+    product_specific: true,
+}
