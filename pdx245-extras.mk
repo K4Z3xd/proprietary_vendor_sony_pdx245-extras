@@ -82,6 +82,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/pdx245-extras/proprietary/product/etc/permissions/com.sonymobile.gameenhancer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.sonymobile.gameenhancer.xml \
     vendor/sony/pdx245-extras/proprietary/product/etc/permissions/com.sonymobile.moviecreator.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.sonymobile.moviecreator.xml \
     vendor/sony/pdx245-extras/proprietary/product/etc/permissions/com.sonymobile.swiqisystemservice.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.sonymobile.swiqisystemservice.xml \
+    vendor/sony/pdx245-extras/proprietary/product/etc/permissions/com.sonymobile.x1.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.sonymobile.x1.xml \
     vendor/sony/pdx245-extras/proprietary/product/etc/permissions/jp.co.sony.mc.cameraapp.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/jp.co.sony.mc.cameraapp.xml \
     vendor/sony/pdx245-extras/proprietary/product/etc/permissions/jp.co.sony.mc.usbextoutaudio.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/jp.co.sony.mc.usbextoutaudio.xml \
     vendor/sony/pdx245-extras/proprietary/system_ext/etc/permissions/com.sony.soundenhancement.libs.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.sony.soundenhancement.libs.xml \
@@ -117,3 +118,47 @@ PRODUCT_COPY_FILES += \
     vendor/sony/pdx245-extras/proprietary/product/etc/permissions/permissions_privapp-meta-app-com-facebook-services.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/permissions_privapp-meta-app-com-facebook-services.xml \
     vendor/sony/pdx245-extras/proprietary/product/etc/sysconfig/config_meta-hiddenapi-allowlist-app-com-facebook-services.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/config_meta-hiddenapi-allowlist-app-com-facebook-services.xml \
     vendor/sony/pdx245-extras/proprietary/system/etc/init/pdx245-cleanup.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/pdx245-cleanup.rc
+PRODUCT_COPY_FILES += vendor/sony/pdx245-extras/proprietary/product/etc/swiqi_app_white_list.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/swiqi_app_white_list.xml
+
+PRODUCT_COPY_FILES += \
+    device/sony/sm8650-common/configs/audio/audio_mspat_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_mspat_configuration.xml \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/init/vendor.semc.hardware.aidlcharge-somc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.semc.hardware.aidlcharge-somc.rc \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/init/vendor.semc.hardware.charger@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.semc.hardware.charger@1.2-service.rc
+
+PRODUCT_PACKAGES += \
+    vendor.semc.hardware.aidlcharger-V3-ndk_platform \
+    vendor.semc.hardware.charger@1.0.somc_vendor \
+    vendor.semc.hardware.charger@1.1.somc_vendor \
+    vendor.semc.hardware.charger@1.2 \
+    vendor.semc.hardware.aidlcharger-service.somc \
+    vendor.semc.hardware.charger@1.2-service
+
+PRODUCT_COPY_FILES += \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/audio_app_white_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_app_white_list.xml \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/video_app_white_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/video_app_white_list.xml
+# Sony Game Enhancer Performance/Thermal/MultiCore, Video Enhancement & Sysconfig
+PRODUCT_PACKAGES += \
+    SemcPowerSaveModule \
+    MultiCoreOptimizer \
+    jp.co.sony.mc.multicoreoptimizer.McoSdkLib \
+    vendor.semc.hardware.aidlthermal-V2-ndk \
+    libthermal_engine \
+    vendor.semc.hardware.aidlthermal-service \
+    vendor.somc.hardware.perfagent-V1-ndk_platform \
+    vendor.somc.hardware.perfagent-service.somc \
+    vendor.somc.hardware.aidlsuperstamina-V1-ndk \
+    vendor.somc.hardware.aidlsuperstamina-service
+
+PRODUCT_COPY_FILES += \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/be_movie_spc:$(TARGET_COPY_OUT_VENDOR)/etc/be_movie_spc \
+    vendor/sony/pdx245-extras/proprietary/system_ext/etc/permissions/com.sonyericsson.psm.sysmonservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.sonyericsson.psm.sysmonservice.xml \
+    vendor/sony/pdx245-extras/proprietary/system_ext/etc/permissions/jp.co.sony.mc.multicoreoptimizer.McoSdkLib.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/jp.co.sony.mc.multicoreoptimizer.McoSdkLib.xml \
+    vendor/sony/pdx245-extras/proprietary/product/etc/sysconfig/config_com.sonymobile.gameenhancer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/config_com.sonymobile.gameenhancer.xml \
+    vendor/sony/pdx245-extras/proprietary/product/etc/sysconfig/config_com.sonyericsson.soundenhancement_preferences.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/config_com.sonyericsson.soundenhancement_preferences.xml \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/init/vendor.semc.hardware.aidlthermal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.semc.hardware.aidlthermal-service.rc \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/thermal/change.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/thermal/change.cfg \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/simple_thermal_monitor.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/simple_thermal_monitor.cfg \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/init/vendor.somc.hardware.perfagent-somc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.somc.hardware.perfagent-somc.rc \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/perfagent/config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perfagent/config.xml \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/perfagent/multicoreoptimizer/config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perfagent/multicoreoptimizer/config.xml \
+    vendor/sony/pdx245-extras/proprietary/vendor/etc/init/vendor.somc.hardware.aidlsuperstamina.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.somc.hardware.aidlsuperstamina.rc

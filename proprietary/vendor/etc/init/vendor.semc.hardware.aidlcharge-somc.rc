@@ -1,0 +1,4 @@
+service vendor.aidlcharger-somc /vendor/bin/hw/vendor.semc.hardware.aidlcharger-service.somc
+    class hal
+    user system
+    group system root
